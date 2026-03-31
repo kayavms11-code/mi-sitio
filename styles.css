@@ -1,0 +1,157 @@
+/* =========================================
+   PALETA CUTE 
+   ========================================= */
+
+:root {
+  --color-principal: #F8A5C2;   /* Rosa pastel principal */
+  --color-secundario: #FDCEDF;  /* Rosa más claro */
+  --color-texto: #5A4A4A;       /* Gris rosado suave */
+  --color-fondo: #FFF5F8;       /* Fondo rosa muy claro */
+  --color-blanco: #FFFFFF;
+}
+
+/* =========================================
+   ESTILOS BASE
+   ========================================= */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.7;
+}
+
+/* Títulos más delicados */
+h1, h2, h3 {
+  font-family: 'Merriweather', serif;
+  color: var(--color-principal);
+  letter-spacing: 1px;
+}
+
+/* =========================================
+   HERO / HEADER
+   ========================================= */
+
+.site-header {
+  background-image: 
+    linear-gradient(rgba(255, 192, 203, 0.5), rgba(255, 182, 193, 0.5)), 
+    url(https://images.unsplash.com/photo-1472214103451-9374bd1c798e);
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  padding: 120px 20px;
+  text-align: center;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+
+.site-header h1 {
+  color: var(--color-blanco);
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.site-header p {
+  color: var(--color-blanco);
+  font-size: 1.2rem;
+}
+
+/* =========================================
+   CONTENIDO
+   ========================================= */
+
+main {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.intro {
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+/* =========================================
+   TARJETAS 
+   ========================================= */
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: var(--color-blanco);
+  padding: 25px;
+  flex: 1;
+  min-width: 250px;
+
+  border-radius: 16px;
+  border: 1px solid #FFE4EC;
+
+  box-shadow: 0 6px 15px rgba(248, 165, 194, 0.2);
+
+  transition: all 0.3s ease;
+}
+
+/* Hover más suave */
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(248, 165, 194, 0.35);
+}
+
+/* Tarjeta destacada */
+.card.emphasis {
+  border-top: 6px solid var(--color-principal);
+  background-color: #FFF0F5;
+}
+
+/* =========================================
+   BLOQUE DE CITA 
+   ========================================= */
+
+.quote {
+  margin: 60px 0;
+  padding: 40px;
+  background: linear-gradient(135deg, #F8A5C2, #FDCEDF);
+  color: var(--color-blanco);
+  border-radius: 20px;
+  text-align: center;
+
+  box-shadow: 0 8px 20px rgba(248, 165, 194, 0.3);
+}
+
+.quote blockquote {
+  margin: 0;
+  font-size: 1.6rem;
+  font-style: italic;
+  font-family: 'Merriweather', serif;
+
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.quote cite {
+  display: block;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+/* =========================================
+   FOOTER 
+   ========================================= */
+
+.site-footer {
+  text-align: center;
+  padding: 25px;
+  background-color: #F8A5C2;
+  color: var(--color-blanco);
+  margin-top: 60px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
